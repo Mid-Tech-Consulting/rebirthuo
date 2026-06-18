@@ -139,7 +139,7 @@
                     </p>
                     <div class="mb-4 rounded-lg border border-zinc-700 bg-zinc-950 p-4">
                         <p class="mb-1 text-xs text-zinc-500">Server Address</p>
-                        <code class="font-mono text-lg text-amber-400">login.rebirthuo.com,2593</code>
+                        <code class="block whitespace-nowrap font-mono text-sm text-amber-400">login.rebirthuo.com,2593</code>
                     </div>
                     <p class="text-sm text-zinc-500">
                         Configure your launcher or client login to use this address. No installer needed.
