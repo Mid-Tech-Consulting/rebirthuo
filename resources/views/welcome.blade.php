@@ -98,7 +98,7 @@
                 </p>
             </div>
 
-            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem;">
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
                 {{-- Easy Install --}}
                 <div class="rounded-xl border border-amber-800/50 bg-amber-900/10 p-8">
                     <div class="mb-4 flex size-12 items-center justify-center rounded-lg bg-amber-600/20">
@@ -110,7 +110,7 @@
                     <ol class="space-y-3 text-zinc-300">
                         <li class="flex gap-3">
                             <span class="flex size-6 shrink-0 items-center justify-center rounded-full bg-amber-600 text-xs font-bold text-white">1</span>
-                            <span>Click the <strong class="text-amber-500">Download</strong> link in the footer below to grab the installer.</span>
+                            <span>Click the <a href="https://github.com/Mid-Tech-Consulting/rebirthuo/releases/download/v1.0.0/RebirthInstaller.zip" download class="font-bold text-amber-500 underline decoration-amber-500/40 underline-offset-2 transition hover:text-amber-400">Download</a> button to grab the installer.</span>
                         </li>
                         <li class="flex gap-3">
                             <span class="flex size-6 shrink-0 items-center justify-center rounded-full bg-amber-600 text-xs font-bold text-white">2</span>
@@ -144,6 +144,27 @@
                     <p class="text-sm text-zinc-500">
                         Configure your launcher or client login to use this address. No installer needed.
                     </p>
+                </div>
+
+                {{-- Play in Browser --}}
+                <div class="rounded-xl border border-zinc-800 bg-zinc-900/50 p-8">
+                    <div class="mb-4 flex size-12 items-center justify-center rounded-lg bg-zinc-800">
+                        <svg class="size-6 text-zinc-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0 0a8.949 8.949 0 0 0 4.951-1.488A3.987 3.987 0 0 0 13 16h-2a3.987 3.987 0 0 0-3.951 3.512A8.949 8.949 0 0 0 12 21Zm3-11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="mb-3 font-cinzel text-xl font-bold text-zinc-100">Play in Browser</h3>
+                    <p class="mb-4 text-zinc-300">
+                        No download at all — launch the <strong class="text-amber-500">ClassicUO</strong> web client right in your browser and connect to Rebirth.
+                    </p>
+                    <a href="https://play.classicuo.org/" target="_blank" rel="noopener"
+                       class="inline-flex items-center gap-2 rounded-lg bg-amber-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-amber-500">
+                        Launch Web Client
+                        <svg class="size-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/>
+                        </svg>
+                    </a>
                 </div>
             </div>
         </div>
